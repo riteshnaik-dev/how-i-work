@@ -9,6 +9,7 @@ The repo is the **framework**: instructions, frameworks, templates and lessons. 
 ```
 You:    "start project"  + paste the request
 Agent:  creates the project folder, runs stage 01
+        gives you research prompts so you learn the topic from real sources
         asks you questions one at a time, applies the right frameworks
         writes 01-understand.md, asks you to approve
 You:    "approve"
@@ -46,6 +47,7 @@ Anyone can use this framework. The repo is read-only for everyone except the own
   _workspace/                company context, glossary, time log, repeat requests
   2026-12-03-short-name/
     PROJECT.md               size, status, stage table, decisions
+    research/                research prompts you ran, and the findings you brought back
     01-understand.md
     02-build.md   + files
     03-check.md

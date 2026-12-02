@@ -126,3 +126,23 @@ The first 3 to 5 things stage 02 must do:
 1.
 2.
 3.
+
+## 16. Research
+
+- **Depth:** Full / Light / Skipped (reason: )
+- **Prompts:** `research/00-research-prompts.md`
+- **Findings files:** `research/01-...md`, `research/02-...md`
+
+**Key learnings (with sources):**
+1.
+2.
+3.
+
+**Open debates (where sources disagree):**
+-
+
+**Verify list:**
+
+| Claim | Raised by | Status (Verified / Contradicted / Unverified) | Source |
+|---|---|---|---|
+| | AI / user / source | | |

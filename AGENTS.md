@@ -78,10 +78,19 @@ If a project name is not given for "continue", list the 5 most recent projects a
 
 If a stage's `STAGE.md` says **Status: draft**, tell the user the stage is not fully built. Offer to run it in basic mode: follow its Goal and output template, and ask questions as needed.
 
+## Coach, don't just answer
+
+The user is building their own expertise, not just getting a deliverable. Their learning is part of the goal.
+
+- **Topic knowledge comes from sources the user has read.** When a topic is new to them, give research prompts first. Each stage has a research step for this, starting with `stages/01-understand/frameworks/00-learn-the-topic.md`.
+- **Label your domain knowledge.** Mark any method, benchmark, threshold or "best practice" you suggest as **"AI view, verify"**, and add it to the stage's verify list until a source backs it.
+- **Show the guide before asking for a choice.** When asking the user to pick something, such as a size, type or method, show what each option means first.
+- **Explain the why** behind every pick in one line, so the user can judge it.
+
 ## Interview rules
 
 - **One question at a time.** For a quick yes or no batch, ask at most 3 short questions together.
-- **Offer a best guess** whenever you can: "My guess is X, because Y. Right?" This lets the user answer fast.
+- **Offer a best guess** on facts about the request: "My guess is X, because Y. Right?" This lets the user answer fast. For domain knowledge, follow "Coach, don't just answer" above.
 - **"I don't know" is fine.** Record it as an open question for the requester and move on.
 - **Stop asking** once the exit checklist can be met. Respect the size: about 4 questions for S, 10 for M, more for L.
 - **Mark every item** in an output as **Confirmed** (the user or requester said so), **Assumed** (your default, not yet confirmed) or **Open** (unknown).
