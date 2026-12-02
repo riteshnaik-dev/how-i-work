@@ -24,6 +24,10 @@
    - Test the expected answer and the competing explanations.
 5. **Record choices.** List every analytic choice and assumption.
 
+## Style
+
+Working files follow `style/spreadsheets.md`: Arial, data in Arial 10, the standard sheet order, colour coding, number formats and a Checks sheet.
+
 ## AI rule for this stage
 
 AI writes formulas, SQL and Python. The user runs them. AI never types a result as a number without a rerunnable source.

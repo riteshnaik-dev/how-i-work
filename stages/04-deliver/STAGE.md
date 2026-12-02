@@ -18,7 +18,7 @@
    - now what (the action and its owner)
 3. **Uncertainty.** Give ranges as numbers, not vague words. State the key assumptions and what was not checked.
 4. **Fit the format** to the audience and the format agreed in stage 01.
-5. **Package.** Use a clear file name with date and version. Put sources and notes inside the file.
+5. **Package.** Build the packet per `style/packet.md`: cover, executive summary, Project Charter from stage 01, findings, what was checked, appendix. Format every file per `style/`. Export the packet to PDF.
 6. **Sign-off.** Ask the requester to confirm it answers the question. Record the reply.
 
 ## Frameworks planned (to build)

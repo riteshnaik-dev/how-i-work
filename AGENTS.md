@@ -17,10 +17,10 @@ This file is the entry point for any AI agent. Claude reads it through `CLAUDE.m
 
 | # | Stage | Question it answers | Output in the project |
 |---|---|---|---|
-| 01 | Understand | What is really being asked, for what decision? | `01-understand/brief.md` + `01-understand/research/` |
+| 01 | Understand | What is really being asked, for what decision? | `01-understand/brief.md`, `project-charter.docx`, `research/` |
 | 02 | Build | What does the data say? | `02-build/build.md` + working files |
 | 03 | Check | Is it right? | `03-check/check.md` |
-| 04 | Deliver | What is the clear answer for the audience? | `04-deliver/deliver.md` + final files |
+| 04 | Deliver | What is the clear answer for the audience? | `04-deliver/deliver.md` + the packet (PDF) per `style/packet.md` |
 | 05 | Learn | What do we keep for next time? | `05-learn/learn.md` |
 
 Each stage folder in `stages/` has:
@@ -139,8 +139,9 @@ The user is building their own expertise, not just getting a deliverable. Their 
 4. **No company data in research prompts.** Describe the company generically.
 5. **Bad news early.** If you find a data problem, or the work runs more than 25% over its time box, tell the user right away. Suggest a message to the requester.
 6. **Stay in your stage.** Do not jump ahead (for example, analysing data during Understand) unless the user asks.
-7. **Plain language.** Short sentences, simple words. Lead with the answer. Follow the preferences in `config.local.md`.
-8. **Ask before acting outside the project folder.** Ask before sending messages, editing shared files, or anything hard to undo.
+7. **One style for every file.** Every document, spreadsheet, slide and chart follows `style/`. Arial everywhere, and Excel data in Arial 10. `_workspace/brand.md` overrides the style defaults where it is filled in.
+8. **Plain language.** Short sentences, simple words. Lead with the answer. Follow `style/writing.md` and the preferences in `config.local.md`.
+9. **Ask before acting outside the project folder.** Ask before sending messages, editing shared files, or anything hard to undo.
 
 ## Repo map
 
@@ -150,6 +151,7 @@ CLAUDE.md               points Claude to this file
 README.md               human guide
 config.example.md       copy to config.local.md (git-ignored)
 stages/                 the 5 stages
+style/                  how every document, spreadsheet, slide and chart looks; packet order
 templates/project.md    PROJECT.md template
 templates/workspace/    starter files for the shared _workspace/
 docs/evidence.md        research behind the framework

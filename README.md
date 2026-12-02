@@ -21,15 +21,25 @@ Agent:  moves to stage 02 ... and so on to 05
 
 | # | Stage | Output in the project |
 |---|---|---|
-| 01 | Understand: the request, your research, the brief | `01-understand/brief.md` + `research/` |
+| 01 | Understand: the request, your research, the brief | `brief.md`, `project-charter.docx`, `research/` |
 | 02 | Build: data, analysis, models | `02-build/build.md` + working files |
 | 03 | Check: tie-outs, tests, review | `03-check/check.md` |
-| 04 | Deliver: answer first, for the audience | `04-deliver/deliver.md` + final files |
+| 04 | Deliver: answer first, for the audience | `deliver.md` + the PDF packet |
 | 05 | Learn: lessons back into the framework | `05-learn/learn.md` |
 
 Every project is sized **S** (quick), **M** (standard) or **L** (high stakes). The size controls how much of each stage runs.
 
 **Coaching, not just answers.** The agent gives you research prompts instead of lecturing, and labels its own suggestions "AI view, verify" until a source backs them. You learn the topic, and you can defend the work.
+
+## One style for everything
+
+The `style/` folder sets how every output looks, so the final packet reads as one piece of work:
+- writing, Word documents, Excel, charts and slides
+- the packet order: cover, executive summary, Project Charter, findings, what was checked, appendix
+- Arial everywhere, and Excel data in Arial 10
+- rules based on ICAEW, FAST, IBCS and UK Analysis Function guidance
+
+Your company brand (logo, colours) goes in your local `_workspace/brand.md`.
 
 ## Use it yourself
 

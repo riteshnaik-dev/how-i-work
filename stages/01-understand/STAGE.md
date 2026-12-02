@@ -9,7 +9,8 @@
 **Output:** in the project's `01-understand/` folder:
 - `research/00-research-prompts.md`
 - `research/01-...md`, `02-...md`: the user's findings
-- `brief.md`, built from `output-template.md`
+- `brief.md`: the working brief, built from `output-template.md`
+- `project-charter.docx`: the professional record of what was agreed, built from `charter-template.md` and formatted per `style/`. It becomes part of the final packet.
 
 **Three phases.** Record the current phase in `PROJECT.md` after every step, so any agent can resume.
 
@@ -17,7 +18,7 @@
 |---|---|---|
 | **A. The request** | A0 to A4 | Basics agreed |
 | **B. Research** | B1 to B4 | The user goes off to research. The session pauses. |
-| **C. The brief** | C1 to C8 | `brief.md` approved |
+| **C. The brief** | C1 to C9 | `brief.md` approved and Project Charter created |
 
 ---
 
@@ -200,7 +201,17 @@ Confirm each line. List any gaps to the user.
    - open items
 2. Ask: "Approve stage 01?"
 
-## C8. Hand-off
+## C8. Project Charter
+
+After approval:
+1. Build `01-understand/project-charter.docx` from `charter-template.md`, using only the approved `brief.md`.
+2. Format it per `style/documents.md` and `style/writing.md`. If `_workspace/brand.md` exists, it overrides the style defaults.
+3. Show the user a summary and ask: "Is the charter ready to share?"
+4. For S, offer it only if the result will be presented.
+
+If the agent cannot create .docx files, save the charter as `project-charter.md` and tell the user to paste it into the Word template.
+
+## C9. Hand-off
 
 On approval:
 - Update `PROJECT.md`.
