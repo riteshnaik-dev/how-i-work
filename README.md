@@ -65,7 +65,7 @@ Anyone can use this framework. The repo is read-only for everyone except the own
     01-understand/
       research/                   prompts, plus the findings you saved
       brief.md
-    02-build/                     build.md + working files
+    02-build/                     research/, data/raw/, scripts/, workbook, build.md
     03-check/                     check.md
     04-deliver/                   deliver.md + final files
     05-learn/                     learn.md
@@ -89,7 +89,7 @@ All the real content lives in plain Markdown under `stages/`, and `AGENTS.md` is
 | Stage | Status |
 |---|---|
 | 01 Understand | v2: request, research, brief |
-| 02 Build | draft |
+| 02 Build | v1: build plan, method research, data gate, analysis |
 | 03 Check | draft |
 | 04 Deliver | draft |
 | 05 Learn | draft |

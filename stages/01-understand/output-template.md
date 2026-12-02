@@ -142,8 +142,8 @@ The first 3 to 5 things stage 02 must do:
 ## 16. Research
 
 - **Depth:** Full / Light / Skipped (reason: )
-- **Prompts:** `01-understand/research/00-research-prompts.md`
-- **Findings files:** `01-understand/research/01-...md`, `02-...md`
+- **Prompts:** `01-understand/research/research-prompts.md`
+- **Findings files:** `01-understand/research/[topic].md`, one file per prompt
 
 **Key learnings (with sources):**
 1.

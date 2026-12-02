@@ -7,8 +7,8 @@
 **Why it matters:** the most common way analysis fails is answering the wrong question. Unclear requirements are a top cause of failed projects. Evidence: `docs/evidence.md`, section 1.
 
 **Output:** in the project's `01-understand/` folder:
-- `research/00-research-prompts.md`
-- `research/01-...md`, `02-...md`: the user's findings
+- `research/research-prompts.md`
+- `research/[topic].md`: the user's findings, one file per prompt
 - `brief.md`: the working brief, built from `output-template.md`
 - `project-charter.docx`: the professional record of what was agreed, built from `charter-template.md` and formatted per `style/`. It becomes part of the final packet.
 
@@ -45,7 +45,7 @@ Read:
 
 ## A2. Decision basics (S, M, L)
 
-Use `frameworks/01-decision-framing.md`. These need no topic knowledge:
+Use `frameworks/decision-framing.md`. These need no topic knowledge:
 1. What decision will this help someone make?
 2. Who makes it?
 3. When is it needed? If it is ongoing, ask for both the first date and how often it refreshes.
@@ -80,7 +80,7 @@ Show a 3-line summary: the request, the decision, the type and size. Ask: "Are t
 
 # Phase B. Research
 
-Follow `frameworks/00-learn-the-topic.md`.
+Follow `frameworks/learn-the-topic.md`.
 
 ## B1. Agree the depth
 
@@ -89,9 +89,9 @@ Ask: "How well do you know this topic: new, some, or well?" Show the depth table
 
 ## B2. Write the prompts
 
-Write the research questions, then turn each into a ready-to-paste prompt using the framework's template. Save them to `01-understand/research/00-research-prompts.md`, including:
+Write the research questions, then turn each into a ready-to-paste prompt using the framework's template. Save them to `01-understand/research/research-prompts.md`, including:
 - a verify list of every "AI view, verify" claim made so far
-- the numbered file name each finding should be saved as
+- the file name each finding should be saved as, named by topic
 
 ## B3. Hand over to the user
 
@@ -99,7 +99,7 @@ Tell the user, in this format:
 
 > **Your research step**
 > 1. Run each prompt in your research tool (one prompt per session).
-> 2. Save each result in `[project]/01-understand/research/` as `01-[topic].md`, `02-[topic].md`, and so on. Include the sources the tool gave.
+> 2. Save each result in `[project]/01-understand/research/` named by topic, for example `cost-allocation.md`. Include the sources the tool gave.
 > 3. Get back to me once the research is done. Say "research is done" or "continue [project name]".
 
 ## B4. Pause
@@ -125,7 +125,7 @@ Set `PROJECT.md` to: stage 01, phase B, **Waiting on research**. End the session
 
 **Rule: the goal is set only after we know what data exists.** The research shows what data this kind of work needs. This step finds out what the user has.
 
-Follow the "Data check" section of `frameworks/03-scope-and-definitions.md`:
+Follow the "Data check" section of `frameworks/scope-and-definitions.md`:
 1. List the data the research says is needed. For each item, note the level (for example, by account, by product, monthly) and the likely source.
 2. Ask: yes, no or not sure for each one. Several can go in one question.
 3. For each "no": find a proxy (marked "AI view, verify") or put it on the gap list.
@@ -140,13 +140,13 @@ Work through the frameworks the table selects, in order. Each file lists the que
 
 | # | Framework | File | S | M | L | Always for type |
 |---|---|---|---|---|---|---|
-| 1 | Decision framing (the rest) | `frameworks/01-decision-framing.md` | yes | yes | yes | all |
-| 2 | Key question (SCQA) | `frameworks/02-key-question-scqa.md` | | yes | yes | Deep dive, Business case, Exec pack, New function |
-| 3 | Scope and definitions | `frameworks/03-scope-and-definitions.md` | light | yes | yes | all |
-| 4 | Issue tree and hypotheses | `frameworks/04-issue-tree-hypotheses.md` | | yes | yes | Variance, Deep dive, Business case |
-| 5 | Stakeholder map | `frameworks/05-stakeholder-map.md` | | | yes | Business case, Exec pack, New function |
-| 6 | Pre-mortem | `frameworks/06-pre-mortem.md` | | optional | yes | New function |
-| 7 | Time box | `frameworks/07-time-box.md` | yes | yes | yes | all |
+| 1 | Decision framing (the rest) | `frameworks/decision-framing.md` | yes | yes | yes | all |
+| 2 | Key question (SCQA) | `frameworks/key-question-scqa.md` | | yes | yes | Deep dive, Business case, Exec pack, New function |
+| 3 | Scope and definitions | `frameworks/scope-and-definitions.md` | light | yes | yes | all |
+| 4 | Issue tree and hypotheses | `frameworks/issue-tree-hypotheses.md` | | yes | yes | Variance, Deep dive, Business case |
+| 5 | Stakeholder map | `frameworks/stakeholder-map.md` | | | yes | Business case, Exec pack, New function |
+| 6 | Pre-mortem | `frameworks/pre-mortem.md` | | optional | yes | New function |
+| 7 | Time box | `frameworks/time-box.md` | yes | yes | yes | all |
 
 "light" means ask only for period, metric definition and format.
 
@@ -162,7 +162,7 @@ If a framework turns up a need for data that the data check didn't cover, go bac
 
 ## C5. Read-back to the requester
 
-- Draft the read-back using `frameworks/08-read-back.md`. The user sends it. You never send messages.
+- Draft the read-back using `frameworks/read-back.md`. The user sends it. You never send messages.
 - Set the brief status to **Awaiting requester confirmation**. When the user reports the reply, update the brief.
 - **Exception:** for S, the user may skip the read-back if they own the question or the ask is already clear. Record why.
 

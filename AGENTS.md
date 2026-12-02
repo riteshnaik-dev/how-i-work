@@ -18,7 +18,7 @@ This file is the entry point for any AI agent. Claude reads it through `CLAUDE.m
 | # | Stage | Question it answers | Output in the project |
 |---|---|---|---|
 | 01 | Understand | What is really being asked, for what decision? | `01-understand/brief.md`, `project-charter.docx`, `research/` |
-| 02 | Build | What does the data say? | `02-build/build.md` + working files |
+| 02 | Build | What does the data say? | `02-build/build.md`, workbook, `data/raw/`, `research/` |
 | 03 | Check | Is it right? | `03-check/check.md` |
 | 04 | Deliver | What is the clear answer for the audience? | `04-deliver/deliver.md` + the packet (PDF) per `style/packet.md` |
 | 05 | Learn | What do we keep for next time? | `05-learn/learn.md` |

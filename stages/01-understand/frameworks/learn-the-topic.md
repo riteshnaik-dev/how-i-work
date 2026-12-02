@@ -28,9 +28,9 @@ Ask the user which one fits. Do not assume.
    - **Benchmarks:** what good looks like, with sources and dates.
    - **Operating it:** for anything recurring, how it is run and governed.
    - **Specific choices:** one question for each method choice already raised in the request.
-3. **Turn each question into a ready-to-paste prompt.** Use the template below. Save the prompts to `01-understand/research/00-research-prompts.md` in the project.
+3. **Turn each question into a ready-to-paste prompt.** Use the template below. Save the prompts to `01-understand/research/research-prompts.md` in the project.
 4. **The user runs the prompts** in a research tool (Perplexity, Gemini Deep Research, Claude research, ChatGPT deep research). The agent does not run them for the user unless asked.
-5. **The user brings back the findings.** Save each one in `01-understand/research/` as `01-[topic].md`, `02-[topic].md`, and so on.
+5. **The user brings back the findings.** Save each one in `01-understand/research/` named by topic, for example `cost-allocation.md`.
 6. **Review together.** For each finding:
    - Do the sources look primary and credible?
    - Do the sources agree with each other?
