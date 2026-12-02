@@ -1,0 +1,10 @@
+# _workspace
+
+Company-specific context the agent reads in every project. This folder lives in `<projects_root>/_workspace/`, never in the framework repo.
+
+| File | What goes in it |
+|---|---|
+| `company-context.md` | Business model, segments, fiscal calendar, systems, key people by role, company-specific lessons |
+| `glossary.md` | Agreed metric definitions |
+| `time-log.md` | Estimate vs. actual hours per project |
+| `repeat-requests.md` | Requests that come back |
