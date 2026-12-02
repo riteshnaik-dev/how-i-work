@@ -6,6 +6,7 @@
 | Requester (role) | |
 | Type | |
 | Size | S / M / L |
+| Path | Full / Fast (S) |
 | Deadline | |
 | Time box | |
 | Current stage | 01 Understand, phase A |

@@ -29,6 +29,8 @@ Agent:  moves to stage 02 ... and so on to 05
 
 Every project is sized **S** (quick), **M** (standard) or **L** (high stakes). The size controls how much of each stage runs.
 
+**Size S uses the fast path** (`stages/fast-path.md`): all 5 stages in one file, `quick.md`, with 3 stops for your yes: "Is this the request?", "Ready to send?" and "Close the project?". If the work turns out bigger, it switches to the full stages.
+
 **Coaching, not just answers.** The agent gives you research prompts instead of lecturing, and labels its own suggestions "AI view, verify" until a source backs them. You learn the topic, and you can defend the work.
 
 ## One style for everything

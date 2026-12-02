@@ -41,7 +41,7 @@ So checking must be planned, done in a different mode from building, and done by
 | A. Plan | Pick 2 or 3 checks | Risk-based plan | Risk-based plan with a named reviewer |
 | B. Verify | Tie-out | Tie-out, second-method recompute, stress tests, spreadsheet review (structural) | All of M, plus a detailed spreadsheet review of high-risk areas |
 | C. Validate | Sense check | Sense check, self-review in a different mode, AI critic pass | All of M |
-| D. Review | Self, after a short break | Self, plus a quick second pair of eyes on the headline numbers if possible | Independent human reviewer. Recheck after fixes |
+| D. Review | Self: check backwards from each output number to its source | Self, plus a quick second pair of eyes on the headline numbers if possible | Independent human reviewer. Recheck after fixes |
 | E. Write up | Short `check.md` | Full `check.md` and assurance note | Full, with reviewer sign-off |
 
 If time is short and checks must be cut, say so in the assurance note. Never imply more checking than was done.

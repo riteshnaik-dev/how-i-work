@@ -8,7 +8,7 @@
 
 ## Change the mode
 
-Use at least two:
+Use at least two for M and L. For S, checking backwards is enough.
 
 | Method | How |
 |---|---|

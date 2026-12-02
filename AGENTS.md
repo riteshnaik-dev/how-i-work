@@ -41,6 +41,7 @@ Every project gets a size in stage 01. The size controls how much of each stage 
 | **Research** | Usually skipped | Light or full | Full |
 | **Read-back** | Can skip if clear | Yes | Yes, plus agreed check-in dates |
 | **Stage 03 Check** | Self-check only | Self-check plus a second method | Adds a named second human reviewer |
+| **Path** | Fast path: `stages/fast-path.md`, one file, 3 stops | Full stages | Full stages |
 
 ## Start project
 
@@ -81,12 +82,14 @@ Follow `stages/01-understand/STAGE.md`. It has 3 phases:
 | B. Research | Research prompts saved to `01-understand/research/`. The user runs them | "Get back to me once the research is done." The session pauses here. |
 | C. The brief | Review the research, then check what data exists, and only then set the goal (key question), scope, issue tree and the rest. Read-back to the requester | `brief.md` approved |
 
+**Size S:** once step A3 confirms size S, switch to `stages/fast-path.md`. It runs all 5 stages in one file, `quick.md`, with 3 stops.
+
 ## Commands
 
 | User says | You do |
 |---|---|
 | Pastes this repo, or says "start project" / "new request" | Run **Start project**. |
-| "continue project", "continue [name]", or "research is done" | Ask for the project path, or use `last_project_location`. Open `PROJECT.md`, find the current stage and phase, and resume. |
+| "continue project", "continue [name]", or "research is done" | Ask for the project path, or use `last_project_location`. Open `PROJECT.md`, find the current stage and phase (or the fast-path part, for size S), and resume. |
 | "status" | Show the stage table from `PROJECT.md` and what is next. |
 | "next stage" | Only after the current stage is approved. Move to the next stage. |
 | "redo [stage]" | Re-run that stage. Keep the old output as `[file]-v1.md`. |
@@ -150,9 +153,10 @@ AGENTS.md               this file (entry point for all agents)
 CLAUDE.md               points Claude to this file
 README.md               human guide
 config.example.md       copy to config.local.md (git-ignored)
-stages/                 the 5 stages
+stages/                 the 5 stages, plus fast-path.md for size S
 style/                  how every document, spreadsheet, slide and chart looks; packet order
 templates/project.md    PROJECT.md template
+templates/quick.md      the one-file record for size S
 templates/workspace/    starter files for the shared _workspace/
 docs/evidence.md        research behind the framework
 docs/research/          source research reports

@@ -49,6 +49,7 @@ Use `frameworks/decision-framing.md`. These need no topic knowledge:
 1. What decision will this help someone make?
 2. Who makes it?
 3. When is it needed? If it is ongoing, ask for both the first date and how often it refreshes.
+4. What form should the answer take: just the number, the number plus why, or a recommendation? This sets how much to build.
 
 The remaining decision-framing questions (what changes based on the answer, precision) can wait for phase C.
 
@@ -71,6 +72,8 @@ Show both guides below, then propose a type and a size, each with a one-line rea
 | **New function or process** | "Take ownership of X." "Set up a process for Y." Something the user will run on an ongoing basis. |
 
 **Sizes:** show the size guide from `AGENTS.md`. If unsure, pick the bigger size.
+
+**If the size is S:** switch to `stages/fast-path.md` now. It covers the rest of all 5 stages with 3 stops.
 
 ## A4. Close phase A
 
@@ -148,7 +151,7 @@ Work through the frameworks the table selects, in order. Each file lists the que
 | 6 | Pre-mortem | `frameworks/pre-mortem.md` | | optional | yes | New function |
 | 7 | Time box | `frameworks/time-box.md` | yes | yes | yes | all |
 
-"light" means ask only for period, metric definition and format.
+"light" means ask only for period, metric definition and format, plus the threshold for Variance requests.
 
 If a framework turns up a need for data that the data check didn't cover, go back to C2 for that item.
 
