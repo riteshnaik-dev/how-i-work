@@ -23,7 +23,7 @@ Agent:  moves to stage 02 ... and so on to 05
 |---|---|---|
 | 01 | Understand: the request, your research, the brief | `brief.md`, `project-charter.docx`, `research/` |
 | 02 | Build: data, analysis, models | `02-build/build.md` + working files |
-| 03 | Check: tie-outs, tests, review | `03-check/check.md` |
+| 03 | Check: tie-outs, tests, review | `03-check/check.md`, `assurance-note.md` |
 | 04 | Deliver: answer first, for the audience | `deliver.md` + the PDF packet |
 | 05 | Learn: lessons back into the framework | `05-learn/learn.md` |
 
@@ -66,7 +66,7 @@ Anyone can use this framework. The repo is read-only for everyone except the own
       research/                   prompts, plus the findings you saved
       brief.md
     02-build/                     research/, data/raw/, scripts/, workbook, build.md
-    03-check/                     check.md
+    03-check/                     check.md, assurance-note.md
     04-deliver/                   deliver.md + final files
     05-learn/                     learn.md
 ```
@@ -90,6 +90,6 @@ All the real content lives in plain Markdown under `stages/`, and `AGENTS.md` is
 |---|---|
 | 01 Understand | v2: request, research, brief |
 | 02 Build | v1: build plan, method research, data gate, analysis |
-| 03 Check | draft |
+| 03 Check | v1: check plan, verify, validate, review, assurance note |
 | 04 Deliver | draft |
 | 05 Learn | draft |
