@@ -35,6 +35,23 @@ Check `_workspace/glossary.md` first. Ask only about what is not already defined
 
 When a definition is agreed, offer to add it to `_workspace/glossary.md`.
 
+## Data check: build only what the data supports
+
+Before agreeing scope, check that the data exists at the level needed. Scope that the data can't support turns into rework later.
+
+1. **List the data** each metric or analysis in scope needs. Note the level (for example, by account, by product, monthly) and the source.
+2. **Ask about each one:** "Do you have [data] at [level]? Yes, no, or not sure?" Several quick ones can go in one question.
+3. **For each "no":**
+   - Is there a proxy? (for example, a total spread by another driver)
+   - If yes, record the proxy as an Assumed method. Label it "AI view, verify" unless the research backs it.
+   - If not, move the item to the **gap list**: what is missing, and who could provide it.
+4. **For each "not sure":** make it an open question with an owner.
+5. **Mapping outside the source.** Ask whether any level (product, sub-group) is mapped outside the source data, for example by account ID. Record the mapping file and its owner.
+
+**Watch for**
+- **Similar-looking measures.** Recognized revenue, ARR and bookings answer different questions. Confirm which one exists at which level before choosing metrics.
+- **Allocation drivers.** If costs must be spread, the driver is a method choice. Different cost types may need different drivers. Make it a research question rather than assuming.
+
 ## Source
 
 - PMI Pulse (2014): poor requirements management was the main cause in 47% of failed projects.

@@ -1,40 +1,59 @@
 # Stage 01: Understand
 
-**Status:** v1
+**Status:** v2
 
-**Goal:** turn a raw request into a confirmed brief. The brief covers the real question, the decision it serves, scope and definitions, size, time box, and a first view of the answer. No data work happens in this stage.
+**Goal:** turn a raw request into a confirmed brief. The user learns the topic from real sources along the way. The brief covers the real question, the decision it serves, scope and definitions, what data exists, size, time box, and a first view of the answer. No data analysis happens in this stage.
 
-**Why it matters:** the most common way analysis fails is answering the wrong question. Unclear requirements are a top cause of failed projects. Ten minutes here saves days later. Evidence: `docs/evidence.md`, section 1.
+**Why it matters:** the most common way analysis fails is answering the wrong question. Unclear requirements are a top cause of failed projects. Evidence: `docs/evidence.md`, section 1.
 
-**Input:**
-- The request, word for word.
-- Who asked.
-- Any attachments.
+**Output:** in the project's `01-understand/` folder:
+- `research/00-research-prompts.md`
+- `research/01-...md`, `02-...md`: the user's findings
+- `brief.md`, built from `output-template.md`
 
-**Output:** `01-understand.md` in the project folder, built from `output-template.md`.
+**Three phases.** Record the current phase in `PROJECT.md` after every step, so any agent can resume.
+
+| Phase | Steps | Ends with |
+|---|---|---|
+| **A. The request** | A0 to A4 | Basics agreed |
+| **B. Research** | B1 to B4 | The user goes off to research. The session pauses. |
+| **C. The brief** | C1 to C7 | `brief.md` approved |
 
 ---
 
-## Step 0. Prepare
+# Phase A. The request
+
+## A0. Prepare
 
 Read:
 - `notes.md` in this folder
 - `PROJECT.md`
-- from `<projects_root>/_workspace/`:
+- from `_workspace/`:
   - `company-context.md`
   - `glossary.md`
   - `repeat-requests.md`
   - `time-log.md`
 
-## Step 1. Capture the request (S, M, L)
+## A1. Capture the request (S, M, L)
 
-- Save the request word for word in section 1 of the output. Do not reword it.
-- Note who asked (role), how it came in (email, chat, meeting) and the date.
-- **Repeat check:** if the request looks like one in `repeat-requests.md`, say so and ask: "This looks like a repeat of [X]. Reuse that project's outputs as a starting point?"
+1. **Ask:** "What is the request?"
+2. **Original or summary?** If the user gives a summary, ask once: "Is there an original message (email, chat)? If so, please paste it. Exact words like 'own' vs. 'support' change the scope." If there is none, record "Summary by user".
+3. **Save it word for word** in section 1 of `brief.md`. Do not reword it.
+4. **Context.** Ask who asked (role is enough), how it came in, and when.
+5. **Repeat check.** If it looks like an entry in `repeat-requests.md`, ask: "This looks like a repeat of [X]. Reuse that project as a starting point?"
 
-## Step 2. Classify: request type and size (S, M, L)
+## A2. Decision basics (S, M, L)
 
-Propose a type and a size, each with a one-line reason. The user confirms.
+Use `frameworks/01-decision-framing.md`. These need no topic knowledge:
+1. What decision will this help someone make?
+2. Who makes it?
+3. When is it needed? If it is ongoing, ask for both the first date and how often it refreshes.
+
+The remaining decision-framing questions (what changes based on the answer, precision) can wait for phase C.
+
+## A3. Type and size (S, M, L)
+
+Show both guides below, then propose a type and a size, each with a one-line reason. The user confirms. A request can have a main type plus a second type.
 
 **Request types**
 
@@ -45,120 +64,151 @@ Propose a type and a size, each with a one-line reason. The user confirms.
 | **Data pull** | "Can you send me the number for X?" |
 | **Business case** | "Should we invest in X?" "What is the ROI of Y?" |
 | **Model** | "Build or fix a model for X." |
-| **Deep dive** | "Help us understand the market, competitor, customer or trend X." A strategic question that needs outside research. |
+| **Deep dive** | "Help us understand the market, competitor, customer or trend X." |
 | **Exec pack** | "Prepare the board or leadership slides for X." |
 | **Recurring report** | A monthly or weekly report, or a change to one. |
+| **New function or process** | "Take ownership of X." "Set up a process for Y." Something the user will run on an ongoing basis. |
 
-**Sizes:** before asking the user to pick a size, show this guide. Never ask for a choice without it. If unsure, pick the bigger size.
+**Sizes:** show the size guide from `AGENTS.md`. If unsure, pick the bigger size.
 
-| | **S: Quick** | **M: Standard** | **L: High stakes** |
-|---|---|---|---|
-| **Looks like** | One number or one question. Under 2 hours. Low risk. | A normal analysis. A few hours to a few days. | Leadership or board sees it, a big decision depends on it, or it runs for weeks. |
-| **Questions in stage 01** | About 4 | About 10 | More, as needed |
-| **Stage 01 frameworks** | Decision, light scope, time box, read-back | Adds key question, full scope, issue tree | Adds stakeholder map and pre-mortem |
-| **Read-back** | Can skip if clear | Yes | Yes, plus agreed check-in dates |
-| **Stage 03 Check** | Self-check only | Self-check plus a second method | Adds a named second human reviewer |
+## A4. Close phase A
 
-## Step 3. Learn the topic (S, M, L)
+Show a 3-line summary: the request, the decision, the type and size. Ask: "Are these basics right?" Then go to phase B.
+
+---
+
+# Phase B. Research
 
 Follow `frameworks/00-learn-the-topic.md`.
-1. Ask the user how well they know the topic, and agree on a depth: full, light or skip.
-2. For full or light, write the research prompts and save them to `research/00-research-prompts.md` in the project.
-3. Pause the stage while the user runs the prompts. Resume when they bring back the findings.
-4. Review the findings with the user, then go on to the interview.
 
-The decision-framing questions (who decides, by when) can be asked before the research, because they need no topic knowledge.
+## B1. Agree the depth
 
-## Step 4. Interview with the frameworks (S, M, L)
+Ask: "How well do you know this topic: new, some, or well?" Show the depth table from the framework file. Agree on full, light or skip.
+- **Skip:** record the reason in section 16 of the brief and go to phase C.
 
-Work through the frameworks this table selects, in this order. Each framework file lists the questions to ask. Follow the interview rules in `AGENTS.md`: one question at a time, and offer a best guess.
+## B2. Write the prompts
+
+Write the research questions, then turn each into a ready-to-paste prompt using the framework's template. Save them to `01-understand/research/00-research-prompts.md`, including:
+- a verify list of every "AI view, verify" claim made so far
+- the numbered file name each finding should be saved as
+
+## B3. Hand over to the user
+
+Tell the user, in this format:
+
+> **Your research step**
+> 1. Run each prompt in your research tool (one prompt per session).
+> 2. Save each result in `[project]/01-understand/research/` as `01-[topic].md`, `02-[topic].md`, and so on. Include the sources the tool gave.
+> 3. Get back to me once the research is done. Say "research is done" or "continue [project name]".
+
+## B4. Pause
+
+Set `PROJECT.md` to: stage 01, phase B, **Waiting on research**. End the session here. Do not continue to phase C until the user comes back.
+
+---
+
+# Phase C. The brief
+
+## C1. Review the research
+
+1. Read every file in `01-understand/research/`. If any planned file is missing, ask whether to wait or go on without it.
+2. Walk the user through the findings, briefly:
+   - **Key learnings**, with sources.
+   - **Where sources disagree.**
+   - **The verify list.** Mark each claim Verified, Contradicted or Unverified.
+   - **Gaps.** If there are major gaps, offer one or two more prompts.
+3. Ask: "Anything in the research that changes how you see the request?"
+4. Write section 16 of the brief.
+
+## C2. Interview with the frameworks
+
+Work through the frameworks the table selects, in order. Each file lists the questions. Use the research to inform your guesses, and cite it.
 
 | # | Framework | File | S | M | L | Always for type |
 |---|---|---|---|---|---|---|
-| 0 | Learn the topic | `frameworks/00-learn-the-topic.md` | ask | ask | ask | Deep dive, Business case, Model: full unless the user knows it well |
-| 1 | Decision framing | `frameworks/01-decision-framing.md` | yes | yes | yes | all |
-| 2 | Key question (SCQA) | `frameworks/02-key-question-scqa.md` | | yes | yes | Deep dive, Business case, Exec pack |
-| 3 | Scope and definitions | `frameworks/03-scope-and-definitions.md` | light | yes | yes | all |
+| 1 | Decision framing (the rest) | `frameworks/01-decision-framing.md` | yes | yes | yes | all |
+| 2 | Key question (SCQA) | `frameworks/02-key-question-scqa.md` | | yes | yes | Deep dive, Business case, Exec pack, New function |
+| 3 | Scope, definitions and data check | `frameworks/03-scope-and-definitions.md` | light | yes | yes | all |
 | 4 | Issue tree and hypotheses | `frameworks/04-issue-tree-hypotheses.md` | | yes | yes | Variance, Deep dive, Business case |
-| 5 | Stakeholder map | `frameworks/05-stakeholder-map.md` | | | yes | Business case, Exec pack |
-| 6 | Pre-mortem | `frameworks/06-pre-mortem.md` | | optional | yes | |
+| 5 | Stakeholder map | `frameworks/05-stakeholder-map.md` | | | yes | Business case, Exec pack, New function |
+| 6 | Pre-mortem | `frameworks/06-pre-mortem.md` | | optional | yes | New function |
 | 7 | Time box | `frameworks/07-time-box.md` | yes | yes | yes | all |
-| 8 | Read-back | `frameworks/08-read-back.md` | yes | yes | yes | all |
 
-"light" means ask only for period, metric definition and format.
+"light" means ask only for period, metric definition, data availability and format.
 
-**Coach, don't just answer.**
-- When you offer a best guess on a method, benchmark or threshold, label it **"AI view, verify"** and add it to the verify list in section 16.
-- Point to the research findings where they cover the point.
-- If they don't, suggest a research prompt rather than asserting the answer.
+**Coach, don't just answer.** When you suggest a method, benchmark or threshold the research does not cover, label it "AI view, verify", add it to the verify list, and offer a prompt to check it.
 
-## Step 5. Draft the brief (S, M, L)
+## C3. Draft the brief
 
-- Fill `output-template.md` and save it as `01-understand.md` in the project folder.
+- Fill `output-template.md` and save it as `01-understand/brief.md`.
 - Mark every item **Confirmed**, **Assumed** or **Open**.
-- For S, sections marked M or L in the template can say "n/a (size S)".
+- For S, sections marked M or L can say "n/a (size S)".
 
-## Step 6. Read-back to the requester (S, M, L)
+## C4. Read-back to the requester
 
-- Draft the read-back message using `frameworks/08-read-back.md`.
-- The user sends it. You do not send messages yourself.
-- Set the brief status to **Awaiting requester confirmation**.
-- When the user reports the reply, update the brief and set the status to **Confirmed by requester on [date]**.
-- **Exception:** for S, the user may skip the read-back if they own the question or the ask is already clear. Record "Read-back skipped: [reason]".
+- Draft the read-back using `frameworks/08-read-back.md`. The user sends it. You never send messages.
+- Set the brief status to **Awaiting requester confirmation**. When the user reports the reply, update the brief.
+- **Exception:** for S, the user may skip the read-back if they own the question or the ask is already clear. Record why.
 
-## Step 7. Exit checklist
+## C5. Exit checklist
 
 Confirm each line. List any gaps to the user.
 
 **All sizes**
-- [ ] The decision this supports, the decision owner and the deadline are known.
+- [ ] The decision, the decision owner and the deadline (or refresh cycle) are known.
 - [ ] Type and size are agreed.
-- [ ] Key metric definitions and the period are clear.
+- [ ] Research is done, or skipped with a reason.
+- [ ] Every "AI view, verify" item is marked Verified, Contradicted or Unverified.
+- [ ] Key definitions and the period are clear.
+- [ ] Data availability is checked. Anything without data is on the gap list, not in scope.
 - [ ] A time box is set.
 - [ ] The read-back is confirmed, or skipped with a reason (S only).
-- [ ] Learn the topic is done, or skipped with a reason.
-- [ ] Every "AI view, verify" item is marked Verified, Contradicted or Unverified.
 
 **M and L add**
-- [ ] The key question is written as one sentence.
-- [ ] The issue tree has the main branches, and the expected answer plus at least one competing explanation are written.
+- [ ] The key question is one sentence.
+- [ ] The issue tree has its main branches, plus the expected answer and at least one competing explanation.
 - [ ] The first data needs are listed for stage 02.
 - [ ] Open questions have an owner.
 
 **L adds**
-- [ ] Stakeholders are mapped, including who reviews the work.
+- [ ] Stakeholders are mapped, including a named reviewer.
 - [ ] Pre-mortem done: top 3 risks, each with a prevention step.
-- [ ] Check-in dates are agreed with the requester.
+- [ ] Check-in dates are agreed.
 
-## Step 8. Gate and hand-off
+## C6. Gate
 
-1. Show the user a 5-line summary:
+1. Show a 5-line summary:
    - one-line ask
    - decision
    - size and time box
    - expected answer
    - open items
 2. Ask: "Approve stage 01?"
-3. On approval:
-   - Update `PROJECT.md`.
-   - Add a row to `_workspace/time-log.md` with the estimate. Leave the actual blank.
-   - If this is a repeat request, update `_workspace/repeat-requests.md`.
-4. Tell the user the next stage is 02 Build, and that it starts from section 15 of the brief.
+
+## C7. Hand-off
+
+On approval:
+- Update `PROJECT.md`.
+- Add a row to `_workspace/time-log.md` with the estimate.
+- If this is a repeat request, update `_workspace/repeat-requests.md`.
+- Tell the user the next stage is 02 Build, which starts from section 15 of the brief.
 
 ---
 
 ## Do not, in this stage
 
-- Do not answer the request or pull data. That is stage 02.
-- Do not invent definitions. Ask, or mark them Assumed.
+- Do not answer the request or analyse data. That is stage 02.
+- Do not lecture on the topic. Give research prompts.
 - Do not present AI knowledge as fact. Label it "AI view, verify" until a source backs it.
-- Do not let a named output ("build a dashboard") replace the question behind it. Ask what decision it serves.
+- Do not invent definitions. Ask, or mark them Assumed.
+- Do not put a metric or analysis in scope if its data does not exist. Put it on the gap list.
+- Do not let a named output ("build a dashboard") replace the question behind it.
 
 ## AI vs. human in this stage
 
 | AI does well | Human owns |
 |---|---|
 | Spotting what is vague in the request | Choosing the real question |
-| Drafting questions, the issue tree and the read-back | Knowing what the requester really needs |
 | Writing research prompts | Running the research and judging the sources |
+| Drafting questions, the issue tree and the read-back | Knowing what the requester really needs |
 | Suggesting competing explanations and risks | Judging which risks matter |

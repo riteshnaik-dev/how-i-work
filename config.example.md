@@ -1,12 +1,13 @@
 # Local config
 
-Copy this file to `config.local.md` and fill it in. `config.local.md` is git-ignored, so personal paths and preferences stay on your machine.
+The agent creates `config.local.md` from this file on first use. `config.local.md` is git-ignored, so personal paths and preferences stay on your machine.
 
 ## Paths
 
-- projects_root: /absolute/path/to/your/projects/folder
+- last_project_location: /absolute/path/where/the/last/project/was/saved
+- workspace_root: /absolute/path/to/the/folder/holding/_workspace
 
-Keep `projects_root` outside this repo. Project files hold company data and must not be committed here.
+Keep both outside this repo. Projects and the workspace hold company data and must not be committed here.
 
 ## Defaults
 

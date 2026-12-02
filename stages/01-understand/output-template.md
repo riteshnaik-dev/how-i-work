@@ -80,9 +80,21 @@ Item tags: **[C]** Confirmed, **[A]** Assumed, **[O]** Open.
 | | |
 | | |
 
-## 9. First view of data needed (M, L)
+## 9. Data check
 
-| Data | Likely source / owner | Status |
+| Data | Level needed | Source / owner | Available? (yes / no / not sure) | If no: proxy or gap |
+|---|---|---|---|---|
+| | | | | |
+
+**Mappings outside the source data:**
+
+| Mapping | Key | File / owner |
+|---|---|---|
+| | | |
+
+**Gap list (out of scope until data exists):**
+
+| Item | What is missing | Who could provide it |
 |---|---|---|
 | | | |
 
@@ -130,8 +142,8 @@ The first 3 to 5 things stage 02 must do:
 ## 16. Research
 
 - **Depth:** Full / Light / Skipped (reason: )
-- **Prompts:** `research/00-research-prompts.md`
-- **Findings files:** `research/01-...md`, `research/02-...md`
+- **Prompts:** `01-understand/research/00-research-prompts.md`
+- **Findings files:** `01-understand/research/01-...md`, `02-...md`
 
 **Key learnings (with sources):**
 1.

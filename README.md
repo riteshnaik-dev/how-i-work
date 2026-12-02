@@ -2,57 +2,63 @@
 
 An AI-run framework for FP&A analysts, senior FP&A analysts and business researchers. It takes any request from "can you look at this?" to a finished, checked deliverable, through the same 5 stages every time.
 
-The repo is the **framework**: instructions, frameworks, templates and lessons. Each request becomes a **project** in a separate folder outside the repo, holding only the outputs.
+The repo is the **framework**: instructions, frameworks, templates and lessons. Each request becomes a **project** in its own folder outside the repo, holding only the outputs.
+
+> **AI agents:** if you were given this repo, read `AGENTS.md` and start a new project with the user.
 
 ## How it works
 
 ```
-You:    "start project"  + paste the request
-Agent:  creates the project folder, runs stage 01
-        gives you research prompts so you learn the topic from real sources
-        asks you questions one at a time, applies the right frameworks
-        writes 01-understand.md, asks you to approve
-You:    "approve"
-Agent:  moves to stage 02 and reads the 01 output first ... and so on to 05
+You:    paste the repo link (or open it in your agent)
+Agent:  "Where should I save this project?"  -> builds the project folders
+Agent:  "What is the request?"  -> a few basic questions (decision, who, when, size)
+Agent:  gives you research prompts on best practices for this request
+        "Save the results in 01-understand/research/ and get back to me."
+You:    run the research, save it, come back: "research is done"
+Agent:  reviews the research with you, finishes the brief, asks you to approve
+Agent:  moves to stage 02 ... and so on to 05
 ```
 
-| # | Stage | Output |
+| # | Stage | Output in the project |
 |---|---|---|
-| 01 | Understand: the real question, decision, scope, size | `01-understand.md` |
-| 02 | Build: data, analysis, models | `02-build.md` + working files |
-| 03 | Check: tie-outs, tests, review | `03-check.md` |
-| 04 | Deliver: answer first, for the audience | `04-deliver.md` + final files |
-| 05 | Learn: lessons back into the framework | `05-learn.md` |
+| 01 | Understand: the request, your research, the brief | `01-understand/brief.md` + `research/` |
+| 02 | Build: data, analysis, models | `02-build/build.md` + working files |
+| 03 | Check: tie-outs, tests, review | `03-check/check.md` |
+| 04 | Deliver: answer first, for the audience | `04-deliver/deliver.md` + final files |
+| 05 | Learn: lessons back into the framework | `05-learn/learn.md` |
 
 Every project is sized **S** (quick), **M** (standard) or **L** (high stakes). The size controls how much of each stage runs.
 
+**Coaching, not just answers.** The agent gives you research prompts instead of lecturing, and labels its own suggestions "AI view, verify" until a source backs them. You learn the topic, and you can defend the work.
+
 ## Use it yourself
 
-Anyone can use this framework. The repo is read-only for everyone except the owner. To use it:
+Anyone can use this framework. The repo is read-only for everyone except the owner.
 
-- **With an AI coding agent:** clone it (steps below) and say "start project". Your config, company context and projects stay on your machine.
-- **In a chat app:** point the AI at this repo's `AGENTS.md` or upload it, then say "start project".
+- **Agents that can create files** (Claude Code, Claude Cowork, Codex, Cursor): clone the repo or give the agent its link. The agent builds the project folders for you. Your config, company context and projects stay on your machine.
+- **Chat apps** (Claude.ai, ChatGPT, Gemini): paste the link to `AGENTS.md`, or upload it. The interview and prompts work, but you create the folders and save the files yourself.
 - **To adapt it:** fork it and make the fork your own. Pull requests are not accepted here.
 
-## Setup
+## Setup (for agents with file access)
 
 1. Clone the repo to a normal local folder. Do not put it in Google Drive, OneDrive or Dropbox, because sync tools can corrupt git.
-2. Open it with your AI agent. With Claude Code, run `claude` inside the folder.
-3. Say "start project". On first run, the agent asks where your projects folder is and creates `config.local.md`.
+2. Open it with your agent. With Claude Code, run `claude` inside the folder.
+3. Say "start project". The agent asks where to save the project and creates `config.local.md`, which is git-ignored.
 
 ## Project folder (outside the repo)
 
 ```
-<projects_root>/
-  _workspace/                company context, glossary, time log, repeat requests
+<location>/
+  _workspace/                     company context, glossary, time log, repeat requests
   2026-12-03-short-name/
-    PROJECT.md               size, status, stage table, decisions
-    research/                research prompts you ran, and the findings you brought back
-    01-understand.md
-    02-build.md   + files
-    03-check.md
-    04-deliver.md + files
-    05-learn.md
+    PROJECT.md                    type, size, current stage and phase, decisions
+    01-understand/
+      research/                   prompts, plus the findings you saved
+      brief.md
+    02-build/                     build.md + working files
+    03-check/                     check.md
+    04-deliver/                   deliver.md + final files
+    05-learn/                     learn.md
 ```
 
 ## Using other agents
@@ -60,19 +66,19 @@ Anyone can use this framework. The repo is read-only for everyone except the own
 All the real content lives in plain Markdown under `stages/`, and `AGENTS.md` is the entry point.
 - **Claude Code:** reads `CLAUDE.md`, which loads `AGENTS.md`. Skills are in `.claude/skills/`.
 - **Codex, Cursor, Gemini CLI and others:** most read `AGENTS.md` directly. If one does not, point it at `AGENTS.md` in your first message.
-- **Chat apps (Claude.ai, ChatGPT, Gemini):** upload `AGENTS.md` and the stage folder you need, then say "start project".
 
 ## Privacy
 
 - No company names, people, figures or documents go into this repo.
-- Company context lives in `<projects_root>/_workspace/`.
-- Lessons from stage 05 are made generic before they are written back to `stages/*/notes.md`.
+- Company context lives in your local `_workspace/`.
+- Research prompts describe the company generically.
+- Lessons from stage 05 are made generic, and you approve them, before they are written back to `stages/*/notes.md`.
 
 ## Status
 
 | Stage | Status |
 |---|---|
-| 01 Understand | v1, ready to test |
+| 01 Understand | v2: request, research, brief |
 | 02 Build | draft |
 | 03 Check | draft |
 | 04 Deliver | draft |

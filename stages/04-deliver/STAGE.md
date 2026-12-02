@@ -6,7 +6,7 @@
 
 **Input:** all earlier stage outputs.
 
-**Output:** `04-deliver.md` (the message and a summary of what was sent) plus the final files.
+**Output:** `04-deliver/deliver.md` (the message and a summary of what was sent) plus the final files in `04-deliver/`.
 
 ## Basic-mode steps
 

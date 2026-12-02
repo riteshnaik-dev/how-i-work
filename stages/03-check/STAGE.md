@@ -4,9 +4,9 @@
 
 **Goal:** make sure the work is right (verification) and answers the right question (validation) before anyone sees it.
 
-**Input:** `01-understand.md`, `02-build.md` and the working files.
+**Input:** `01-understand/brief.md`, `02-build/build.md` and the working files.
 
-**Output:** `03-check.md`: what was checked, by whom, issues found and fixed, and the limits that remain.
+**Output:** `03-check/check.md`: what was checked, by whom, issues found and fixed, and the limits that remain.
 
 ## Basic-mode steps
 

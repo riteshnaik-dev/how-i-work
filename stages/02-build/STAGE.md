@@ -4,9 +4,9 @@
 
 **Goal:** get the data, check it is fit for use, and do the analysis that answers the key question from stage 01.
 
-**Input:** `01-understand.md`, especially sections 8, 9 and 15.
+**Input:** `01-understand/brief.md` (especially sections 8, 9 and 15) and the research in `01-understand/research/`.
 
-**Output:** `02-build.md` plus working files (Excel, SQL, Python) in the project folder.
+**Output:** `02-build/build.md` plus working files (Excel, SQL, Python) in `02-build/`.
 
 ## Basic-mode steps
 

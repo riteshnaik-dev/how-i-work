@@ -1,6 +1,6 @@
 # _workspace
 
-Company-specific context the agent reads in every project. This folder lives in `<projects_root>/_workspace/`, never in the framework repo.
+Company-specific context the agent reads in every project. This folder lives at `<workspace_root>/_workspace/` (set in `config.local.md`), never in the framework repo.
 
 | File | What goes in it |
 |---|---|

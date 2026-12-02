@@ -6,7 +6,7 @@
 
 **Input:** all earlier stage outputs.
 
-**Output:** `05-learn.md`, plus updates to logs and notes.
+**Output:** `05-learn/learn.md`, plus updates to logs and notes.
 
 ## Basic-mode steps
 
