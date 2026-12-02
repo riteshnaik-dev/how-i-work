@@ -79,7 +79,7 @@ Follow `stages/01-understand/STAGE.md`. It has 3 phases:
 |---|---|---|
 | A. The request | "What is the request?" Then basic questions: decision, who, when, type, size | Basics agreed |
 | B. Research | Research prompts saved to `01-understand/research/`. The user runs them | "Get back to me once the research is done." The session pauses here. |
-| C. The brief | Review the research, then scope, data check, issue tree and the rest. Read-back to the requester | `brief.md` approved |
+| C. The brief | Review the research, then check what data exists, and only then set the goal (key question), scope, issue tree and the rest. Read-back to the requester | `brief.md` approved |
 
 ## Commands
 

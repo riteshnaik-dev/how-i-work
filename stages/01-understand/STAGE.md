@@ -17,7 +17,7 @@
 |---|---|---|
 | **A. The request** | A0 to A4 | Basics agreed |
 | **B. Research** | B1 to B4 | The user goes off to research. The session pauses. |
-| **C. The brief** | C1 to C7 | `brief.md` approved |
+| **C. The brief** | C1 to C8 | `brief.md` approved |
 
 ---
 
@@ -120,37 +120,52 @@ Set `PROJECT.md` to: stage 01, phase B, **Waiting on research**. End the session
 3. Ask: "Anything in the research that changes how you see the request?"
 4. Write section 16 of the brief.
 
-## C2. Interview with the frameworks
+## C2. Data check (S, M, L)
 
-Work through the frameworks the table selects, in order. Each file lists the questions. Use the research to inform your guesses, and cite it.
+**Rule: the goal is set only after we know what data exists.** The research shows what data this kind of work needs. This step finds out what the user has.
+
+Follow the "Data check" section of `frameworks/03-scope-and-definitions.md`:
+1. List the data the research says is needed. For each item, note the level (for example, by account, by product, monthly) and the likely source.
+2. Ask: yes, no or not sure for each one. Several can go in one question.
+3. For each "no": find a proxy (marked "AI view, verify") or put it on the gap list.
+4. Record any mappings kept outside the source data, and who owns them.
+5. Fill section 9 of the brief.
+
+This step checks that the data **exists**. Whether the data is **good** (complete, ties to trusted totals) is checked in stage 02.
+
+## C3. Interview with the frameworks
+
+Work through the frameworks the table selects, in order. Each file lists the questions. Use the research and the data check to inform your guesses, and cite them. The key question and scope must stay within what the data check says is possible.
 
 | # | Framework | File | S | M | L | Always for type |
 |---|---|---|---|---|---|---|
 | 1 | Decision framing (the rest) | `frameworks/01-decision-framing.md` | yes | yes | yes | all |
 | 2 | Key question (SCQA) | `frameworks/02-key-question-scqa.md` | | yes | yes | Deep dive, Business case, Exec pack, New function |
-| 3 | Scope, definitions and data check | `frameworks/03-scope-and-definitions.md` | light | yes | yes | all |
+| 3 | Scope and definitions | `frameworks/03-scope-and-definitions.md` | light | yes | yes | all |
 | 4 | Issue tree and hypotheses | `frameworks/04-issue-tree-hypotheses.md` | | yes | yes | Variance, Deep dive, Business case |
 | 5 | Stakeholder map | `frameworks/05-stakeholder-map.md` | | | yes | Business case, Exec pack, New function |
 | 6 | Pre-mortem | `frameworks/06-pre-mortem.md` | | optional | yes | New function |
 | 7 | Time box | `frameworks/07-time-box.md` | yes | yes | yes | all |
 
-"light" means ask only for period, metric definition, data availability and format.
+"light" means ask only for period, metric definition and format.
+
+If a framework turns up a need for data that the data check didn't cover, go back to C2 for that item.
 
 **Coach, don't just answer.** When you suggest a method, benchmark or threshold the research does not cover, label it "AI view, verify", add it to the verify list, and offer a prompt to check it.
 
-## C3. Draft the brief
+## C4. Draft the brief
 
 - Fill `output-template.md` and save it as `01-understand/brief.md`.
 - Mark every item **Confirmed**, **Assumed** or **Open**.
 - For S, sections marked M or L can say "n/a (size S)".
 
-## C4. Read-back to the requester
+## C5. Read-back to the requester
 
 - Draft the read-back using `frameworks/08-read-back.md`. The user sends it. You never send messages.
 - Set the brief status to **Awaiting requester confirmation**. When the user reports the reply, update the brief.
 - **Exception:** for S, the user may skip the read-back if they own the question or the ask is already clear. Record why.
 
-## C5. Exit checklist
+## C6. Exit checklist
 
 Confirm each line. List any gaps to the user.
 
@@ -175,7 +190,7 @@ Confirm each line. List any gaps to the user.
 - [ ] Pre-mortem done: top 3 risks, each with a prevention step.
 - [ ] Check-in dates are agreed.
 
-## C6. Gate
+## C7. Gate
 
 1. Show a 5-line summary:
    - one-line ask
@@ -185,7 +200,7 @@ Confirm each line. List any gaps to the user.
    - open items
 2. Ask: "Approve stage 01?"
 
-## C7. Hand-off
+## C8. Hand-off
 
 On approval:
 - Update `PROJECT.md`.
