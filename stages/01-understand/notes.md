@@ -15,5 +15,6 @@ Lessons for this stage. The agent reads this file before running the stage. Stag
 - [2026-12-02] When a user gives a summary of a request, ask once for the original message. Small words change scope.
 - [2026-12-02] Show the size guide before asking for a size. People can't commit to a label they haven't seen defined.
 - [2026-12-02] Check data availability before agreeing the metric list. Ask yes, no or not sure for each data item, and move anything without data to a gap list.
+- [2026-12-02] Set the goal only after the data check. A key question written before knowing what data exists can promise something that can't be built.
 - [2026-12-02] Revenue, ARR and bookings often exist at different levels. Confirm which one exists where before choosing metrics.
 - [2026-12-02] Don't answer domain questions for the user. Give research prompts, and label AI suggestions "AI view, verify".
