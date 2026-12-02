@@ -91,5 +91,5 @@ All the real content lives in plain Markdown under `stages/`, and `AGENTS.md` is
 | 01 Understand | v2: request, research, brief |
 | 02 Build | v1: build plan, method research, data gate, analysis |
 | 03 Check | v1: check plan, verify, validate, review, assurance note |
-| 04 Deliver | draft |
+| 04 Deliver | v1: storyline, draft, packet, send and sign-off |
 | 05 Learn | draft |
