@@ -9,3 +9,5 @@ Company-specific context the agent reads in every project. This folder lives at 
 | `glossary.md` | Agreed metric definitions |
 | `time-log.md` | Estimate vs. actual hours per project |
 | `repeat-requests.md` | Requests that come back |
+| `learning-log.md` | What you learned per project, and what to learn next |
+| `framework-lessons.md` | Created only if you cannot write to the framework repo: your lessons for it |

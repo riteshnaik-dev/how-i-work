@@ -59,7 +59,7 @@ Anyone can use this framework. The repo is read-only for everyone except the own
 
 ```
 <location>/
-  _workspace/                     company context, glossary, time log, repeat requests
+  _workspace/                     company context, glossary, time log, repeat requests, learning log
   2026-12-03-short-name/
     PROJECT.md                    type, size, current stage and phase, decisions
     01-understand/
@@ -92,4 +92,4 @@ All the real content lives in plain Markdown under `stages/`, and `AGENTS.md` is
 | 02 Build | v1: build plan, method research, data gate, analysis |
 | 03 Check | v1: check plan, verify, validate, review, assurance note |
 | 04 Deliver | v1: storyline, draft, packet, send and sign-off |
-| 05 Learn | draft |
+| 05 Learn | v1: review, capture, improve the framework, close |

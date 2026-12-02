@@ -69,7 +69,7 @@ Create:
 ```
 
 - Save `last_project_location` to `config.local.md`. Create the file from `config.example.md` if it is missing. It is git-ignored.
-- **Workspace check:** if no `workspace_root` is set in config, ask once where to keep the shared workspace (company context, glossary, logs). Suggest the parent folder of the project location. Create `<workspace_root>/_workspace/` from `templates/workspace/`.
+- **Workspace check:** if no `workspace_root` is set in config, ask once where to keep the shared workspace (company context, glossary, logs, learning log). Suggest the parent folder of the project location. Create `<workspace_root>/_workspace/` from `templates/workspace/`.
 
 ### 3. Run stage 01
 
